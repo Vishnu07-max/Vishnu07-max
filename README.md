@@ -89,72 +89,54 @@ me.say_hi()
 - Explored AI/ML application development.
 
 ---
-
-## `04 / PROJECT LAB`
-
-\<table> \<tr> \<td width="50%" valign="top">
+## 03 / PROJECT LAB
 
 ### 🌾 Kisan Mitra AI
+An AI-powered farming assistant designed to help farmers make informed agricultural decisions.
 
-An AI-powered agriculture assistant designed to help farmers access useful agricultural information.
-
-**Features**
-
+**Features:**
 - Hindi and English support
-- Weather information
 - Mandi price information
+- Weather forecasts
 - AI-based farming assistance
 
-`React` `Django REST` `Python` `ML` `PostgreSQL`
-
-\</td> \<td width="50%" valign="top">
+**Tech:** React, Tailwind CSS, Django REST API, Python, PostgreSQL, Machine Learning
 
 ### 🌍 Wanderlust
-
 A full-stack travel blogging platform where users can share travel stories and experiences.
 
-**Features**
-
+**Features:**
 - Blog creation
 - Travel stories
 - User interaction
 
-`Python` `Django` `HTML` `CSS` `JavaScript`
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+**Tech:** Python, Django, HTML, CSS, JavaScript
 
 ### 👁️ Face Recognition
-
 A computer vision project focused on face recognition.
 
-**Technologies**
-
+**Features:**
 - Face detection
 - Image processing
 - CNN-based approach
 
-`Python` `OpenCV` `CNN`
-
-\</td>
-\<td width="50%" valign="top">
+**Tech:** Python, OpenCV, CNN
 
 ### 🏪 Refillo
-
 A web-based project focused on helping manage a local kirana store.
 
-**Technologies**
-
-- Frontend development
-- Web interface
+**Features:**
 - Store management concept
+- User-friendly interface
+- Frontend web application
 
-`HTML` `CSS` `JavaScript`
+**Tech:** HTML, CSS, JavaScript
 
-\</td>
-\</tr>
-\</table>
 
----
+
+
+
+
 
 ## `05 / GITHUB STATISTICS`
 
