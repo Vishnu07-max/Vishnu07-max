@@ -45,21 +45,23 @@ me.say_hi()
 
 ## `01 / TECH STACK`
 
-### Languages & Development
+<h3 align="center">Languages & Development</h3>
 
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python,java,javascript,html,css](https://skillicons.dev/icons?i=python,java,javascript,html,css)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" />
+</p>
 
-### Frameworks & Libraries
+<h3 align="center">Frameworks & Libraries</h3>
 
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=django,react,tailwind,opencv,tensorflow](https://skillicons.dev/icons?i=django,react,tailwind,opencv,tensorflow)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,react,tailwind,opencv,tensorflow" />
+</p>
 
-### Database & Tools
+<h3 align="center">Database & Tools</h3>
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma,linux](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma,linux)" />
-\</p>
-
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma" />
+</p>
 
 ## `02 / WHAT I BUILD`
 
