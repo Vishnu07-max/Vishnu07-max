@@ -1,14 +1,16 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123456,100:00F5A0&height=190&section=header&text=VISHNU%20YADAV&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:123456,100:00F5A0\&height=190\&section=header\&text=VISHNU%20YADAV\&fontSize=45\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast\&descAlignY=60\&animation=fadeIn)" width="100%" />
+<div align="center">
 
-\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00F5A0&center=true&vCenter=true&width=650&lines=Hey+there!+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=900\&color=00F5A0\&center=true\&vCenter=true\&width=650\&lines=Hey+there!+I)'m+Vishnu+Yadav;Software+Developer+in+Progress;Building+Full+Stack+Web+Applications;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" /> \</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123456,100:00F5A0&height=190&section=header&text=VISHNU%20YADAV&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&animation=fadeIn" width="100%" />
 
-\<p>   \<img src="[https://komarev.com/ghpvc/?username=Vishnu07-max&label=PROFILE+VIEWS&color=00F5A0&style=for-the-badge](https://komarev.com/ghpvc/?username=Vishnu07-max\&label=PROFILE+VIEWS\&color=00F5A0\&style=for-the-badge)" /> \</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00F5A0&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Vishnu+Yadav;Software+Developer;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast" />
 
-\</div>
+<img src="https://komarev.com/ghpvc/?username=Vishnu07-max&label=PROFILE+VIEWS&color=00F5A0&style=for-the-badge" />
+
+</div>
 
 ---
+
 
 ## `> whoami`
 
