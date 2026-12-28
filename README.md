@@ -133,36 +133,50 @@ A web-based project focused on helping manage a local kirana store.
 **Tech:** HTML, CSS, JavaScript
 
 
+## 05 / GITHUB STATISTICS
 
+<div align="center">
 
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/?username=Vishnu07-max&show_icons=true&theme=tokyonight&hide_border=true" />
 
+<img height="180" src="https://streak-stats.demolab.com?user=Vishnu07-max&theme=tokyonight&hide_border=true&background=050816&ring=00F5A0&fire=00F5A0&currStreakLabel=00F5A0" />
 
-
-## `05 / GITHUB STATISTICS`
-
-\<div align="center">
-
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Vishnu07-max&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5A0&icon_color=00F5A0&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=Vishnu07-max\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00F5A0\&icon_color=00F5A0\&text_color=FFFFFF)" />
-
-\<img height="170" src="[https://streak-stats.demolab.com?user=Vishnu07-max&theme=tokyonight&hide_border=true&background=050816&ring=00F5A0&fire=00F5A0&currStreakLabel=00F5A0](https://streak-stats.demolab.com?user=Vishnu07-max\&theme=tokyonight\&hide_border=true\&background=050816\&ring=00F5A0\&fire=00F5A0\&currStreakLabel=00F5A0)" />
-
-\</div>
-
-### Most Used Languages
-
-\<div align="center">
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vishnu07-max&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5A0&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Vishnu07-max\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00F5A0\&text_color=FFFFFF)" />
-
-\</div>
+</div>
 
 ---
 
-## `06 / CONTRIBUTION ACTIVITY`
+## 06 / MOST USED LANGUAGES
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Vishnu07-max&bg_color=050816&color=00F5A0&line=00F5A0&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Vishnu07-max\&bg_color=050816\&color=00F5A0\&line=00F5A0\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Vishnu07-max&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 07 / CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vishnu07-max&bg_color=050816&color=00F5A0&line=00F5A0&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Contribution Snake 🐍
 
