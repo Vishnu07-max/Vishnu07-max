@@ -135,14 +135,7 @@ A web-based project focused on helping manage a local kirana store.
 
 ## 05 / GITHUB STATISTICS
 
-<div align="center">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/?username=Vishnu07-max&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="180" src="https://streak-stats.demolab.com?user=Vishnu07-max&theme=tokyonight&hide_border=true&background=050816&ring=00F5A0&fire=00F5A0&currStreakLabel=00F5A0" />
-
-</div>
-
+<img src="https://github-readme-stats-five-xi-54.vercel.app/api?username=Vishnu07-max&show_icons=true&theme=radical" />
 ---
 
 ## 06 / MOST USED LANGUAGES
