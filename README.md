@@ -168,10 +168,7 @@ A web-based project focused on helping manage a local kirana store.
 
 ### Contribution Snake 🐍
 
-\<img src="[https://raw.githubusercontent.com/Vishnu07-max/Vishnu07-max/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Vishnu07-max/Vishnu07-max/output/github-contribution-grid-snake.svg)" width="100%" alt="GitHub contribution snake animation" />
-
-\</div>
-
+![GitHub Contribution Snake](https://raw.githubusercontent.com/Vishnu07-max/Vishnu07-max/output/github-contribution-grid-snake.svg)
 ---
 
 ## `07 / CONNECT WITH ME`
