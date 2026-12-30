@@ -140,12 +140,7 @@ A web-based project focused on helping manage a local kirana store.
 
 ## 06 / MOST USED LANGUAGES
 
-<div align="center">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Vishnu07-max&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
+<img src="https://github-readme-stats-five-xi-54.vercel.app/api/top-langs/?username=Vishnu07-max&layout=compact&theme=radical" />
 ---
 
 ## 07 / CONTRIBUTION ACTIVITY
