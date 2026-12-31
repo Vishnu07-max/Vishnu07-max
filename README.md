@@ -154,13 +154,16 @@ A web-based project focused on helping manage a local kirana store.
 <img src="https://github-readme-stats-five-xi-54.vercel.app/api/top-langs/?username=Vishnu07-max&layout=compact&theme=radical" />
 ---
 
-## 07 / CONTRIBUTION ACTIVITY
 
-<div align="center">
+<h2>📊 07 / CONTRIBUTION DASHBOARD</h2>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vishnu07-max&bg_color=050816&color=00F5A0&line=00F5A0&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
+<p align="center">
+  <img
+    src="https://github-profiles-insights.vercel.app/api/contrib-3d?username=Vishnu07-max&style=night-green"
+    width="100%"
+    alt="3D GitHub Contribution Dashboard"
+  />
+</p>
 
 
 
