@@ -173,22 +173,18 @@ A web-based project focused on helping manage a local kirana store.
 
 ## `07 / CONNECT WITH ME`
 
-\<div align="center">
 
-\<a href="[https://github.com/Vishnu07-max](https://github.com/Vishnu07-max)"> \<img src="[https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-000000?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-\<a href="[https://www.linkedin.com/in/vishnu-yadav-422470337/](https://www.linkedin.com/in/vishnu-yadav-422470337/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Vishnu07--max-black?style=for-the-badge&logo=github)](https://github.com/Vishnu07-max)
 
-\</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vishnu_Yadav-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vishnu-yadav-422470337/)
+
+<a href="mailto:yramvishnu@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 ---
 
-\<div align="center">
+### BUILD. LEARN. INNOVATE. REPEAT.
 
-### `> BUILD. LEARN. INNOVATE. REPEAT.`
-
-**Thanks for visiting my profile!**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:123456,100:050816&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00F5A0,50:123456,100:050816\&height=110\&section=footer)" width="100%" />
-
-\</div>
+Thanks for visiting my profile! 🚀
