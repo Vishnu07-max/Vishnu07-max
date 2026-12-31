@@ -144,21 +144,6 @@ A web-based project focused on helping manage a local kirana store.
 **Tech:** HTML, CSS, JavaScript
 
 
-
-
-
-<h2>📊 07 / CONTRIBUTION DASHBOARD</h2>
-
-<p align="center">
-  <img
-    src="https://github-profiles-insights.vercel.app/api/contrib-3d?username=Vishnu07-max&style=night-green"
-    width="100%"
-    alt="3D GitHub Contribution Dashboard"
-  />
-</p>
-
-
-
 ## 📊 05 / GITHUB ANALYTICS
 
 <table>
@@ -176,8 +161,15 @@ A web-based project focused on helping manage a local kirana store.
 
 
 
+<h2>📊 07 / CONTRIBUTION DASHBOARD</h2>
 
-
+<p align="center">
+  <img
+    src="https://github-profiles-insights.vercel.app/api/contrib-3d?username=Vishnu07-max&style=night-green"
+    width="100%"
+    alt="3D GitHub Contribution Dashboard"
+  />
+</p>
 
 
 
