@@ -144,15 +144,7 @@ A web-based project focused on helping manage a local kirana store.
 **Tech:** HTML, CSS, JavaScript
 
 
-## 05 / GITHUB STATISTICS
 
-<img src="https://github-readme-stats-five-xi-54.vercel.app/api?username=Vishnu07-max&show_icons=true&theme=radical" />
----
-
-## 06 / MOST USED LANGUAGES
-
-<img src="https://github-readme-stats-five-xi-54.vercel.app/api/top-langs/?username=Vishnu07-max&layout=compact&theme=radical" />
----
 
 
 <h2>📊 07 / CONTRIBUTION DASHBOARD</h2>
@@ -167,9 +159,18 @@ A web-based project focused on helping manage a local kirana store.
 
 
 
+## 📊 05 / GITHUB ANALYTICS
 
-
-
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github-readme-stats-five-xi-54.vercel.app/api?username=Vishnu07-max&show_icons=true&theme=radical" />
+    </td>
+    <td width="50%">
+      <img src="https://github-readme-stats-five-xi-54.vercel.app/api/top-langs/?username=Vishnu07-max&layout=compact&theme=radical" />
+    </td>
+  </tr>
+</table>
 
 
 
