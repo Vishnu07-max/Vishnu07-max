@@ -100,6 +100,47 @@ me.say_hi()
 - Explored AI/ML application development.
 
 ---
+
+## 🏆 Internships & Certifications
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./full-stack-2025.jpeg">
+        <img src="./full-stack-2025.jpeg" width="100%" alt="Python Full Stack Certificate"/>
+      </a>
+      <br/>
+      <b>Python Full Stack Internship</b>
+      <br/>
+      <sub>SRDT Technologies · 2025</sub>
+      <br/>
+      <a href="./full-stack-2025.jpeg">👆 View Certificate</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="./ai-ml-2026.jpeg">
+        <img src="./ai-ml-2026.jpeg" width="100%" alt="AI ML Certificate"/>
+      </a>
+      <br/>
+      <b>AI/ML Internship</b>
+      <br/>
+      <sub>SRDT Technologies · 2026</sub>
+      <br/>
+      <a href="./ai-ml-2026.jpeg">👆 View Certificate</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="./green-skills-2026.jpg">
+        <img src="./green-skills-2026.jpg" width="65%" alt="Green Skills Certificate"/>
+      </a>
+      <br/>
+      <b>Green Skills & Applied AI · 2026</b>
+      <br/>
+      <a href="./green-skills-2026.jpg">👆 View Certificate</a>
+    </td>
+  </tr>
+</table>
+
 ## 03 / PROJECT LAB
 
 ### 🌾 Kisan Mitra AI
